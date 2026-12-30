@@ -1,4 +1,5 @@
 # Tic Tac Toe: Vanishing Mode
+![Game screenshot](screenshot.png)
 
 A neon, glass-style Tic Tac Toe built with plain HTML, CSS and JavaScript. Each player can keep only **3 marks** on the board, so the game never ends in a full-board draw.
 
