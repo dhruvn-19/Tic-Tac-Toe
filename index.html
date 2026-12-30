@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIC TAC TOE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game">
+        <h1>TIC TAC TOE</h1>
+        <div class="names">
+            <input id="name-X" placeholder="Player X" maxlength="12">
+            <input id="name-O" placeholder="Player O" maxlength="12">
+        </div>
+        <div class="scores">
+            <p>X: <span id="score-X">0</span></p>
+            <p>O: <span id="score-O">0</span></p>
+        </div>
+        <p id="status">Player X's turn</p>
+
+        <div class="board">
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+
+        </div>
+
+        <button id="restart">Restart</button>
+        <button id="reset-scores">Reset Scores</button>
+        <p class="credit">
+        Made by
+        <a href="https://github.com/dhruvn-19" target="_blank" rel="noopener">Dhruvn</a>
+        </p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
